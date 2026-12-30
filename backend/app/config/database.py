@@ -23,4 +23,4 @@ def get_db_connection():
         finally:
             connection_pool.putconn(conn)
     else:
-        raise Exception("Database connection pool is not available")
+        raise  Exception("Database connection pool is not available")
